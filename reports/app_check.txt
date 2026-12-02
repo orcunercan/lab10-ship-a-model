@@ -1,0 +1,17 @@
+Evidence that the app runs (stationwatch v0002, PowerShell, from the repository root)
+
+1. Start line
+$env:MODEL_ROOT = "registry"; $env:MODEL_VERSION = "v0002"; python -m stationwatch.serve
+stationwatch: serving v0002 from registry on http://127.0.0.1:7860
+
+2. One prediction
+Inputs: hour 8, weekday 1 (Tuesday), temp_c 18, rain_mm 0, capacity 19, bikes_now 3,
+event_nearby 0, minutes_since_restock 400
+Result: Chance of running empty in the next hour: 65% (WARNING: send a van)
+
+3. Out-of-range input (hour 3)
+Error: hour must be between 5 and 22, got 3.
+
+4. A version that does not exist
+$env:MODEL_VERSION = "v9999"; python -m stationwatch.serve
+stationwatch: cannot start: v9999 not found in registry; have ['v0001', 'v0002']

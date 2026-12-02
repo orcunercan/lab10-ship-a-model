@@ -1,0 +1,7 @@
+rank,settings,seed,data_id,val_avg_precision,val_roc_auc,val_accuracy,val_recall,val_precision,val_missed_empty,val_false_alarms,val_caught_empty
+1,logreg C=0.01,7,0b7d00b946ccc0cc,0.7844,0.9169,0.8458,0.5033,0.8128,150,35,152
+1,logreg C=0.01,8,2f5a2d1dde9bb538,0.7721,0.9089,0.8392,0.4934,0.7884,153,40,149
+1,logreg C=0.01,9,c618291ffbf5477e,0.7682,0.9036,0.8383,0.5066,0.7727,149,45,153
+2,logreg C=0.1,7,0b7d00b946ccc0cc,0.7766,0.916,0.85,0.6225,0.7402,114,66,188
+2,logreg C=0.1,8,2f5a2d1dde9bb538,0.7769,0.911,0.8575,0.6424,0.7549,108,63,194
+2,logreg C=0.1,9,c618291ffbf5477e,0.764,0.903,0.8375,0.6159,0.7019,116,79,186

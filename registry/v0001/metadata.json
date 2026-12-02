@@ -1,0 +1,44 @@
+{
+  "version": "v0001",
+  "created": "2026-12-02T15:11:00",
+  "config": {
+    "seed": 7,
+    "model": "forest",
+    "C": 1.0,
+    "n_estimators": 200,
+    "min_samples_leaf": 5,
+    "max_iter": 2000,
+    "threshold": 0.5,
+    "runs_dir": "runs",
+    "registry_dir": "registry"
+  },
+  "metrics": {
+    "val_avg_precision": 0.7694,
+    "val_roc_auc": 0.9072,
+    "val_accuracy": 0.8508,
+    "val_recall": 0.6391,
+    "val_precision": 0.7338,
+    "val_missed_empty": 109,
+    "val_false_alarms": 70,
+    "val_caught_empty": 193
+  },
+  "data_id": "0b7d00b946ccc0cc",
+  "model_sha256": "da08cbdaac168c134341d7a4585eb79d7a223bb029887f9f695b840ea0d617f0",
+  "libraries": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "baseline": {
+    "val_avg_precision": 0.2517,
+    "val_roc_auc": 0.5,
+    "val_accuracy": 0.7483,
+    "val_recall": 0.0,
+    "val_precision": 0.0,
+    "val_missed_empty": 302,
+    "val_false_alarms": 0,
+    "val_caught_empty": 0
+  }
+}

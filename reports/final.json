@@ -1,0 +1,65 @@
+{
+  "chosen": "logreg C=0.01",
+  "chosen_config": {
+    "seed": 7,
+    "model": "logreg",
+    "C": 0.01,
+    "n_estimators": 100,
+    "min_samples_leaf": 5,
+    "max_iter": 2000,
+    "threshold": 0.5,
+    "runs_dir": "runs",
+    "registry_dir": "registry"
+  },
+  "choose_on": "val_avg_precision",
+  "data_id": "0b7d00b946ccc0cc",
+  "baseline": {
+    "val_avg_precision": 0.2517,
+    "val_roc_auc": 0.5,
+    "val_accuracy": 0.7483,
+    "val_recall": 0.0,
+    "val_precision": 0.0,
+    "val_missed_empty": 302,
+    "val_false_alarms": 0,
+    "val_caught_empty": 0
+  },
+  "validation": {
+    "val_avg_precision": 0.7844,
+    "val_roc_auc": 0.9169,
+    "val_accuracy": 0.8458,
+    "val_recall": 0.5033,
+    "val_precision": 0.8128,
+    "val_missed_empty": 150,
+    "val_false_alarms": 35,
+    "val_caught_empty": 152
+  },
+  "seed_spread": {
+    "logreg C=0.01": {
+      "mean": 0.7749,
+      "min": 0.7682,
+      "max": 0.7844
+    },
+    "logreg C=0.1": {
+      "mean": 0.7725,
+      "min": 0.764,
+      "max": 0.7769
+    }
+  },
+  "effectively_tied": [
+    "logreg C=0.1",
+    "logreg C=1.0",
+    "logreg C=10.0",
+    "forest 400 trees",
+    "forest 200 trees"
+  ],
+  "test": {
+    "test_avg_precision": 0.7789,
+    "test_roc_auc": 0.9094,
+    "test_accuracy": 0.8492,
+    "test_recall": 0.5265,
+    "test_precision": 0.8071,
+    "test_missed_empty": 143,
+    "test_false_alarms": 38,
+    "test_caught_empty": 159
+  }
+}

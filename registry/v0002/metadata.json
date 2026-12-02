@@ -1,0 +1,54 @@
+{
+  "version": "v0002",
+  "created": "2026-12-02T15:11:10",
+  "config": {
+    "seed": 7,
+    "model": "logreg",
+    "C": 0.01,
+    "n_estimators": 100,
+    "min_samples_leaf": 5,
+    "max_iter": 2000,
+    "threshold": 0.5,
+    "runs_dir": "runs",
+    "registry_dir": "registry"
+  },
+  "metrics": {
+    "val_avg_precision": 0.7844,
+    "val_roc_auc": 0.9169,
+    "val_accuracy": 0.8458,
+    "val_recall": 0.5033,
+    "val_precision": 0.8128,
+    "val_missed_empty": 150,
+    "val_false_alarms": 35,
+    "val_caught_empty": 152
+  },
+  "data_id": "0b7d00b946ccc0cc",
+  "model_sha256": "a79ba2a3d5e39f38a7061ebf3d40096b3f525f956dcb2f2c0f53e949828070a5",
+  "libraries": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "baseline": {
+    "val_avg_precision": 0.2517,
+    "val_roc_auc": 0.5,
+    "val_accuracy": 0.7483,
+    "val_recall": 0.0,
+    "val_precision": 0.0,
+    "val_missed_empty": 302,
+    "val_false_alarms": 0,
+    "val_caught_empty": 0
+  },
+  "test_metrics": {
+    "test_avg_precision": 0.7789,
+    "test_roc_auc": 0.9094,
+    "test_accuracy": 0.8492,
+    "test_recall": 0.5265,
+    "test_precision": 0.8071,
+    "test_missed_empty": 143,
+    "test_false_alarms": 38,
+    "test_caught_empty": 159
+  }
+}
