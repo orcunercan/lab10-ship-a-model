@@ -1,0 +1,12 @@
+# Keep secrets, history, caches and dev-only files out of the image
+.env
+.git
+.gitignore
+runs/
+reports/
+tests/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
