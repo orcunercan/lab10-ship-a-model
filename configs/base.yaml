@@ -1,0 +1,8 @@
+# Default settings: the chosen logistic regression
+seed: 7
+model: logreg
+C: 0.01  # chosen in the sweep (see reports/final.json)
+max_iter: 2000
+threshold: 0.5
+runs_dir: runs
+registry_dir: registry

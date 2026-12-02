@@ -1,0 +1,11 @@
+# Candidates tried in the sweep; each line overrides configs/base.yaml
+runs:
+  - {model: logreg, C: 0.01}
+  - {model: logreg, C: 0.1}
+  - {model: logreg, C: 1.0}
+  - {model: logreg, C: 10.0}
+  - {model: forest, n_estimators: 50}
+  - {model: forest, n_estimators: 200}
+  - {model: forest, n_estimators: 400}
+# Seeds for repeating the top two settings
+seeds: [7, 8, 9]
